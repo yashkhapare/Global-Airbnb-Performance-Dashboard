@@ -6,13 +6,17 @@ An interactive **Power BI Dashboard** analyzing global Airbnb listing performanc
 ## 📊 Dashboard Preview
 
 ### 1. Global Listing Performance
-![Global Listing Performance](images/01-global-performance.webp)
+![Global Performance](Global%20Performance.png)
 
 ### 2. City Market Share and Ratings
-![City Market Share and Ratings](images/02-market-share-ratings.webp)
+![City Market Share](City%20Market%20Share.png)
 
-### 3. Review Frequency and Host Trust
-![Review Frequency and Host Trust](images/03-review-frequency-trust.webp)
+### 3. City Market Share and Ratings
+![City Market Share and Ratings](City%20Market%20Share%20and%20Ratings.png)
+
+### 4. Review Frequency and Host Trust
+![Review Frequency](Review%20Frequency.png)
+
 
 ---
 
