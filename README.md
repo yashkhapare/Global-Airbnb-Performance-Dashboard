@@ -64,18 +64,16 @@ An interactive **Power BI Dashboard** analyzing global Airbnb listing performanc
 
 ---
 
+
 ## 📂 Repository Structure
 
 ```text
-Global-Airbnb-Performance-Dashboard/
-│
-├── README.md
-├── Global-Airbnb-Performance-Dashboard.pbix
-│
-└── images/
-    ├── 01-global-performance.webp
-    ├── 02-market-share-ratings.webp
-    └── 03-review-frequency-trust.webp
+├── City Market Share and Ratings.png
+├── City Market Share.png
+├── Global Airbnb Performance Dashboard Report.pdf
+├── Global Performance.png
+├── Review Frequency.png
+└── README.md
 ```
 
 ---
