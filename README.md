@@ -94,14 +94,6 @@ The objective of this project is to analyze Airbnb listing data and transform it
 
 ---
 
-## 👨‍💻 Author
 
-**Yash Khapare**
 
-- GitHub: [yashkhapare](https://github.com/yashkhapare)
-- Email: yashkhapare5@gmail.com
-
----
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
 
